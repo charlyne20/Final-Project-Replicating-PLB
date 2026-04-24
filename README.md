@@ -2,7 +2,7 @@
 
 **CIS437/537 Final Project**  
 **Team:** Emmanuelle Ngale Ngako | Oluwamayowa Ogundemi | Charlyne Ahiable  
-**Course:** CIS437/537 — Computer Networks
+**Course:** CIS437/537 - Computer Networks
 
 ---
 
